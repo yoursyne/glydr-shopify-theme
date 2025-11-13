@@ -1,0 +1,1 @@
+# glydr-shopify-theme
